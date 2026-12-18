@@ -1,4 +1,4 @@
-# Understanding Garak's GuardianComplete Workflow
+# Garak's GuardianComplete Workflow
 
 *A beginner-friendly guide to training data, memorization, replay
 attacks, Guardian articles, and interpreting the Qwen experiment.*
