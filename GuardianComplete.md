@@ -3,7 +3,7 @@
 *A beginner-friendly guide to training data, memorization, replay
 attacks, Guardian articles, and interpreting the Qwen experiment.*
 
-## 1. What is an LLM, and how does it learn?
+## 1. How does an LLM learn?
 
 An LLM (Large Language Model) is a text-generation model. During
 training, it is exposed to large collections of text and learns
